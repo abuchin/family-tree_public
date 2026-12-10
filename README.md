@@ -9,6 +9,22 @@ diverged. Built with [Dash](https://dash.plotly.com/), [Cytoscape.js](https://js
 ![Dash](https://img.shields.io/badge/dash-2.17-informational)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## Screenshots
+
+Taken from the built-in sample family (fictional people).
+
+**Tree**: click anyone to see their details, then extend the selection to parents, siblings, children or all descendants.
+
+![Family tree](docs/images/tree.png)
+
+**Timeline**: births, marriages and deaths on one axis; hollow markers are approximate dates.
+
+![Timeline](docs/images/timeline.png)
+
+**Map**: where people were born and where they lived or died; "Show all family migration" draws every route at once.
+
+![Map of family migration](docs/images/map.png)
+
 ## Features
 
 - **Tree** — a zoomable, searchable T-bar family tree; hover a person to light up their immediate family.

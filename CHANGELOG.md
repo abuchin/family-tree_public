@@ -7,6 +7,7 @@ All notable changes are listed here. The format follows
 ## [Unreleased]
 
 ### Added
+- README screenshots of the Tree, Timeline and Map views (`docs/images/`).
 - `examples/`: the sample family as plain files (GEDCOM, places, Russian names), easy to find and try.
 - **EN | RU button.** Switches the whole interface and people's names between English and Russian:
   labels, tabs, Timeline and Map text, data issues, dates (`ABT 1880` -> `ок. 1880`), with correct
