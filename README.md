@@ -46,6 +46,13 @@ opens a **fictional** family at <http://localhost:8050>. Click a person, switch 
 and **Map**, and try *Show all family migration*. It includes one deliberate data error so the *Data Issues*
 panel has something to show.
 
+The same family is in [`examples/`](examples/) as plain files (`sample_family.ged` plus its places and Russian
+names), if you would like to look at the GEDCOM or use it as a template:
+
+```bash
+family-tree serve examples/sample_family.ged --places examples/sample_places.json --names examples/sample_names_ru.json
+```
+
 ## Use your own family
 
 Export a GEDCOM 5.5.1 file from MyHeritage, Ancestry, Gramps or similar, then:

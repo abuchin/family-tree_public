@@ -1,0 +1,100 @@
+{
+  "Berlin, Germany": {
+    "label": "Berlin, Germany",
+    "lat": 52.52,
+    "lon": 13.405,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Brooklyn, New York, USA": {
+    "label": "Brooklyn, New York, United States",
+    "lat": 40.6501,
+    "lon": -73.9496,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Cork, Ireland": {
+    "label": "Cork, Ireland",
+    "lat": 51.8985,
+    "lon": -8.4756,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Dublin, Ireland": {
+    "label": "Dublin, Ireland",
+    "lat": 53.3498,
+    "lon": -6.2603,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Haifa, Israel": {
+    "label": "Haifa, Israel",
+    "lat": 32.794,
+    "lon": 34.9896,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Krakow, Poland": {
+    "label": "Krakow, Poland",
+    "lat": 50.0647,
+    "lon": 19.945,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Leeds, England": {
+    "label": "Leeds, England, United Kingdom",
+    "lat": 53.8008,
+    "lon": -1.5491,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Miami, Florida, USA": {
+    "label": "Miami, Florida, United States",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "precision": "full",
+    "source": "manual"
+  },
+  "New York, New York, USA": {
+    "label": "New York, New York, United States",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Seattle, Washington, USA": {
+    "label": "Seattle, Washington, United States",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Tel Aviv, Israel": {
+    "label": "Tel Aviv, Israel",
+    "lat": 32.0853,
+    "lon": 34.7818,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Toronto, Ontario, Canada": {
+    "label": "Toronto, Ontario, Canada",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Vancouver, British Columbia, Canada": {
+    "label": "Vancouver, British Columbia, Canada",
+    "lat": 49.2827,
+    "lon": -123.1207,
+    "precision": "full",
+    "source": "manual"
+  },
+  "Warsaw, Poland": {
+    "label": "Warsaw, Poland",
+    "lat": 52.2297,
+    "lon": 21.0122,
+    "precision": "full",
+    "source": "manual"
+  }
+}
