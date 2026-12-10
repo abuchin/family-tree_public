@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: family-tree
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    # Single worker: the parsed tree is held in process memory.
+    startCommand: gunicorn family_tree.wsgi:server -b 0.0.0.0:$PORT -w 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      # Sample data so the first deploy boots; replace with your own GEDCOM
+      # on a persistent disk (data/*.ged is gitignored).
+      - key: GED_FILE
+        value: family_tree/sample/sample_family.ged
+      - key: PLACES_FILE
+        value: family_tree/sample/sample_places.json
+      - key: APP_PASSWORD
+        sync: false

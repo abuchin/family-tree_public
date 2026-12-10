@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "family-tree-explorer"
+version = "0.1.0"
+description = "Explore a GEDCOM family tree as an interactive Tree, Timeline and Map."
+readme = "README.md"
+requires-python = ">=3.11"   # tested on 3.11 and 3.13
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["genealogy", "gedcom", "family tree", "visualization", "dash"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: Dash",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Topic :: Sociology :: Genealogy",
+]
+# Lower bounds are the versions this was developed and tested with; upper bounds stop at
+# the next major release, whose Dash 3 / Bootstrap 2 changes have not been tried.
+dependencies = [
+    "dash>=2.17,<3",
+    "dash-bootstrap-components>=1.6,<2",
+    "dash-cytoscape>=1.0,<2",
+    "flask>=2.1",
+    "plotly>=5.24",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+deploy  = ["gunicorn>=22"]                                # serve with: gunicorn family_tree.wsgi:server -w 1
+dev     = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5"]
+browser = ["playwright>=1.40"]                            # end-to-end tests that drive a real browser
+
+[project.scripts]
+family-tree = "family_tree.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["family_tree*"]
+
+[tool.setuptools.package-data]
+family_tree = ["assets/*.js", "sample/*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "browser: end-to-end tests that drive a real browser (need Playwright; skipped if unavailable)",
+]
+
+[tool.ruff]
+line-length = 110
+extend-exclude = ["build", "dist"]
+
+[tool.ruff.lint]
+select = ["F", "E7", "E9", "B"]
+ignore = ["B008"]

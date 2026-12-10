@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+
+# GEDCOM data files — keep your family data out of version control
+data/*.ged
+
+# macOS
+.DS_Store
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# Test artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Cursor
+.claude/
+data/places.json
+data/places.json.tmp

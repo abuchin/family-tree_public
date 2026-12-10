@@ -1,0 +1,13 @@
+{
+  "given": {
+    "Jakub": "Якуб", "Rivka": "Ривка", "Samuel": "Сэмюэл", "Esther": "Эстер", "Morris": "Моррис",
+    "Helen": "Хелен", "David": "Дэвид", "Thomas": "Томас", "Mary": "Мэри", "Patrick": "Патрик",
+    "Nora": "Нора", "Kathleen": "Кэтлин", "Henry": "Генри", "Aaron": "Аарон", "Judith": "Джудит",
+    "Anne": "Энн", "Paul": "Пол", "Margaret": "Маргарет", "Daniel": "Даниэль", "Ruth": "Рут",
+    "Sarah": "Сара", "Avi": "Ави", "Mia": "Мия", "Eli": "Эли", "Noa": "Ноа"
+  },
+  "surnames": {
+    "Kowal": "Ковал", "Berg": "Берг", "Price": "Прайс", "Brant": "Брант", "Doyle": "Дойл",
+    "Clarke": "Кларк", "Lin": "Лин", "Cohen": "Коэн"
+  }
+}

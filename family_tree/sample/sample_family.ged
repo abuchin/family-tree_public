@@ -1,0 +1,453 @@
+0 HEAD
+1 SOUR family-tree-visualizer-sample
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+1 NOTE Fictional sample family for demos and tests. Not real people.
+0 @I1@ INDI
+1 NAME Jakub /Kowal/
+2 GIVN Jakub
+2 SURN Kowal
+1 SEX M
+1 BIRT
+2 DATE ABT 1880
+2 PLAC Warsaw, Poland
+1 DEAT
+2 DATE 1951
+2 PLAC Brooklyn, New York, USA
+1 IMMI
+2 DATE 1912
+2 PLAC New York, New York, USA
+1 RESI
+2 DATE 1930
+2 PLAC Brooklyn, New York, USA
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Rivka /Berg/
+2 GIVN Rivka
+2 SURN Berg
+1 SEX F
+1 BIRT
+2 DATE 1884
+2 PLAC Krakow, Poland
+1 DEAT
+2 DATE 1960
+2 PLAC Brooklyn, New York, USA
+1 IMMI
+2 DATE 1912
+2 PLAC New York, New York, USA
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Samuel /Kowal/
+2 GIVN Samuel
+2 SURN Kowal
+1 SEX M
+1 BIRT
+2 DATE 1908
+2 PLAC Warsaw, Poland
+1 DEAT
+2 DATE 1985
+2 PLAC Miami, Florida, USA
+1 IMMI
+2 DATE 1912
+2 PLAC New York, New York, USA
+1 RESI
+2 DATE 1940
+2 PLAC Brooklyn, New York, USA
+1 RESI
+2 DATE 1970
+2 PLAC Miami, Florida, USA
+1 FAMS @F2@
+1 FAMC @F1@
+0 @I4@ INDI
+1 NAME Esther /Kowal/
+2 GIVN Esther
+2 SURN Kowal
+1 SEX F
+1 BIRT
+2 DATE 1911
+2 PLAC Warsaw, Poland
+1 DEAT
+2 DATE 1999
+2 PLAC Toronto, Ontario, Canada
+1 IMMI
+2 DATE 1912
+2 PLAC New York, New York, USA
+1 RESI
+2 DATE 1935
+2 PLAC Toronto, Ontario, Canada
+1 FAMS @F3@
+1 FAMC @F1@
+0 @I5@ INDI
+1 NAME Morris /Kowal/
+2 GIVN Morris
+2 SURN Kowal
+1 SEX M
+1 BIRT
+2 DATE 1915
+2 PLAC New York, New York, USA
+1 DEAT
+2 DATE 1992
+2 PLAC Seattle, Washington, USA
+1 RESI
+2 DATE 1950
+2 PLAC Brooklyn, New York, USA
+1 RESI
+2 DATE 1975
+2 PLAC Seattle, Washington, USA
+1 FAMS @F6@
+1 FAMC @F1@
+0 @I6@ INDI
+1 NAME Helen /Price/
+2 GIVN Helen
+2 SURN Price
+1 SEX F
+1 BIRT
+2 DATE 1912
+2 PLAC Leeds, England
+1 DEAT
+2 DATE 1990
+2 PLAC Miami, Florida, USA
+1 EMIG
+2 DATE 1930
+2 PLAC New York, New York, USA
+1 FAMS @F2@
+0 @I7@ INDI
+1 NAME David /Brant/
+2 GIVN David
+2 SURN Brant
+1 SEX M
+1 BIRT
+2 DATE 1908
+2 PLAC Toronto, Ontario, Canada
+1 DEAT
+2 DATE 1980
+2 PLAC Toronto, Ontario, Canada
+1 FAMS @F3@
+0 @I8@ INDI
+1 NAME Thomas /Doyle/
+2 GIVN Thomas
+2 SURN Doyle
+1 SEX M
+1 BIRT
+2 DATE 1875
+2 PLAC Dublin, Ireland
+1 DEAT
+2 DATE 1940
+2 PLAC Leeds, England
+1 RESI
+2 DATE 1920
+2 PLAC Leeds, England
+1 FAMS @F4@
+0 @I9@ INDI
+1 NAME Mary /Walsh/
+2 GIVN Mary
+2 SURN Walsh
+1 SEX F
+1 BIRT
+2 DATE ABT 1878
+2 PLAC Cork, Ireland
+1 DEAT
+2 DATE 1950
+2 PLAC Leeds, England
+1 RESI
+2 DATE 1920
+2 PLAC Leeds, England
+1 FAMS @F4@
+0 @I10@ INDI
+1 NAME Patrick /Doyle/
+2 GIVN Patrick
+2 SURN Doyle
+1 SEX M
+1 BIRT
+2 DATE 1903
+2 PLAC Dublin, Ireland
+1 DEAT
+2 DATE 1975
+2 PLAC Leeds, England
+1 RESI
+2 DATE 1920
+2 PLAC Leeds, England
+1 FAMC @F4@
+0 @I11@ INDI
+1 NAME Nora /Doyle/
+2 GIVN Nora
+2 SURN Doyle
+1 SEX F
+1 BIRT
+2 DATE 1906
+2 PLAC Dublin, Ireland
+1 DEAT
+2 DATE 1991
+2 PLAC Vancouver, British Columbia, Canada
+1 EMIG
+2 DATE 1927
+2 PLAC Toronto, Ontario, Canada
+1 RESI
+2 DATE 1960
+2 PLAC Vancouver, British Columbia, Canada
+1 FAMS @F5@
+1 FAMC @F4@
+0 @I12@ INDI
+1 NAME Kathleen /Doyle/
+2 GIVN Kathleen
+2 SURN Doyle
+1 SEX F
+1 BIRT
+2 DATE 1909
+2 PLAC Leeds, England
+1 DEAT
+2 DATE 1996
+2 PLAC Seattle, Washington, USA
+1 EMIG
+2 DATE 1934
+2 PLAC New York, New York, USA
+1 RESI
+2 DATE 1975
+2 PLAC Seattle, Washington, USA
+1 FAMS @F6@
+1 FAMC @F4@
+0 @I13@ INDI
+1 NAME Henry /Clarke/
+2 GIVN Henry
+2 SURN Clarke
+1 SEX M
+1 BIRT
+2 DATE 1904
+2 PLAC Leeds, England
+1 DEAT
+2 DATE 1978
+2 PLAC Vancouver, British Columbia, Canada
+1 EMIG
+2 DATE 1928
+2 PLAC Toronto, Ontario, Canada
+1 FAMS @F5@
+0 @I14@ INDI
+1 NAME Aaron /Kowal/
+2 GIVN Aaron
+2 SURN Kowal
+1 SEX M
+1 BIRT
+2 DATE 1935
+2 PLAC Brooklyn, New York, USA
+1 DEAT
+2 DATE 2010
+2 PLAC Miami, Florida, USA
+1 RESI
+2 DATE 1970
+2 PLAC Miami, Florida, USA
+1 FAMC @F2@
+0 @I15@ INDI
+1 NAME Judith /Kowal/
+2 GIVN Judith
+2 SURN Kowal
+1 SEX F
+1 BIRT
+2 DATE 1938
+2 PLAC Brooklyn, New York, USA
+1 RESI
+2 DATE 2005
+2 PLAC Miami, Florida, USA
+1 FAMC @F2@
+0 @I16@ INDI
+1 NAME Anne /Brant/
+2 GIVN Anne
+2 SURN Brant
+1 SEX F
+1 BIRT
+2 DATE 1938
+2 PLAC Toronto, Ontario, Canada
+1 DEAT
+2 DATE 2015
+2 PLAC Vancouver, British Columbia, Canada
+1 RESI
+2 DATE 1980
+2 PLAC Vancouver, British Columbia, Canada
+1 FAMC @F3@
+0 @I17@ INDI
+1 NAME Paul /Brant/
+2 GIVN Paul
+2 SURN Brant
+1 SEX M
+1 BIRT
+2 DATE 1941
+2 PLAC Toronto, Ontario, Canada
+1 RESI
+2 DATE 2000
+2 PLAC Toronto, Ontario, Canada
+1 FAMC @F3@
+0 @I18@ INDI
+1 NAME Margaret /Clarke/
+2 GIVN Margaret
+2 SURN Clarke
+1 SEX F
+1 BIRT
+2 DATE 1932
+2 PLAC Toronto, Ontario, Canada
+1 DEAT
+2 DATE 2019
+2 PLAC Vancouver, British Columbia, Canada
+1 RESI
+2 DATE 1960
+2 PLAC Vancouver, British Columbia, Canada
+1 FAMC @F5@
+0 @I19@ INDI
+1 NAME Daniel /Kowal/
+2 GIVN Daniel
+2 SURN Kowal
+1 SEX M
+1 BIRT
+2 DATE 1940
+2 PLAC New York, New York, USA
+1 RESI
+2 DATE 1975
+2 PLAC Seattle, Washington, USA
+1 RESI
+2 DATE 2010
+2 PLAC Seattle, Washington, USA
+1 FAMS @F7@
+1 FAMC @F6@
+0 @I20@ INDI
+1 NAME Ruth /Kowal/
+2 GIVN Ruth
+2 SURN Kowal
+1 SEX F
+1 BIRT
+2 DATE 1943
+2 PLAC Brooklyn, New York, USA
+1 RESI
+2 DATE 1970
+2 PLAC Tel Aviv, Israel
+1 RESI
+2 DATE 2015
+2 PLAC Tel Aviv, Israel
+1 FAMS @F8@
+1 FAMC @F6@
+0 @I21@ INDI
+1 NAME Sarah /Lin/
+2 GIVN Sarah
+2 SURN Lin
+1 SEX F
+1 BIRT
+2 DATE 1945
+2 PLAC Seattle, Washington, USA
+1 RESI
+2 DATE 2010
+2 PLAC Seattle, Washington, USA
+1 FAMS @F7@
+0 @I22@ INDI
+1 NAME Avi /Cohen/
+2 GIVN Avi
+2 SURN Cohen
+1 SEX M
+1 BIRT
+2 DATE 1941
+2 PLAC Haifa, Israel
+1 RESI
+2 DATE 1970
+2 PLAC Tel Aviv, Israel
+1 FAMS @F8@
+0 @I23@ INDI
+1 NAME Mia /Kowal/
+2 GIVN Mia
+2 SURN Kowal
+1 SEX F
+1 BIRT
+2 DATE 1972
+2 PLAC Seattle, Washington, USA
+1 RESI
+2 DATE 2000
+2 PLAC Seattle, Washington, USA
+1 FAMC @F7@
+0 @I24@ INDI
+1 NAME Eli /Kowal/
+2 GIVN Eli
+2 SURN Kowal
+1 SEX M
+1 BIRT
+2 DATE 1975
+2 PLAC Seattle, Washington, USA
+1 RESI
+2 DATE 2005
+2 PLAC Berlin, Germany
+1 RESI
+2 DATE 2020
+2 PLAC Berlin, Germany
+1 FAMC @F7@
+0 @I25@ INDI
+1 NAME Noa /Cohen/
+2 GIVN Noa
+2 SURN Cohen
+1 SEX F
+1 BIRT
+2 DATE 1968
+2 PLAC Tel Aviv, Israel
+1 RESI
+2 DATE 2018
+2 PLAC Tel Aviv, Israel
+1 FAMC @F8@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 CHIL @I4@
+1 CHIL @I5@
+1 MARR
+2 DATE 1906
+2 PLAC Warsaw, Poland
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I6@
+1 CHIL @I14@
+1 CHIL @I15@
+1 MARR
+2 DATE 1920
+2 PLAC Brooklyn, New York, USA
+0 @F3@ FAM
+1 HUSB @I7@
+1 WIFE @I4@
+1 CHIL @I16@
+1 CHIL @I17@
+1 MARR
+2 DATE 1936
+2 PLAC Toronto, Ontario, Canada
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I10@
+1 CHIL @I11@
+1 CHIL @I12@
+1 MARR
+2 DATE 1901
+2 PLAC Dublin, Ireland
+0 @F5@ FAM
+1 HUSB @I13@
+1 WIFE @I11@
+1 CHIL @I18@
+1 MARR
+2 DATE 1930
+2 PLAC Toronto, Ontario, Canada
+0 @F6@ FAM
+1 HUSB @I5@
+1 WIFE @I12@
+1 CHIL @I19@
+1 CHIL @I20@
+1 MARR
+2 DATE 1938
+2 PLAC New York, New York, USA
+0 @F7@ FAM
+1 HUSB @I19@
+1 WIFE @I21@
+1 CHIL @I23@
+1 CHIL @I24@
+1 MARR
+2 DATE 1970
+2 PLAC Seattle, Washington, USA
+0 @F8@ FAM
+1 HUSB @I22@
+1 WIFE @I20@
+1 CHIL @I25@
+1 MARR
+2 DATE 1966
+2 PLAC Tel Aviv, Israel
+0 TRLR

@@ -1,0 +1,6 @@
+include LICENSE README.md CHANGELOG.md
+recursive-include family_tree/assets *.js
+recursive-include family_tree/sample *
+recursive-include tests *.py
+prune data
+global-exclude __pycache__ *.py[cod]
