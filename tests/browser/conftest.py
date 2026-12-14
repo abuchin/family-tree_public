@@ -44,12 +44,16 @@ def server():
         proc.wait(timeout=10)
 
 
+# Keeps Chromium from crashing on small CI runners ("Target crashed") by not using /dev/shm.
+CHROMIUM_ARGS = ['--disable-dev-shm-usage']
+
+
 @pytest.fixture(scope='module')
 def browser():
     with playwright_sync.sync_playwright() as p:
         for kwargs in ({'channel': 'chrome'}, {}):
             try:
-                b = p.chromium.launch(headless=True, **kwargs)
+                b = p.chromium.launch(headless=True, args=CHROMIUM_ARGS, **kwargs)
                 break
             except Exception:
                 b = None
