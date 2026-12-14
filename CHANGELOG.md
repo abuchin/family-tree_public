@@ -21,6 +21,8 @@ All notable changes are listed here. The format follows
 - `UNKNOWN` marker in the parser, so the translated "Неизвестно" / "Unknown" is applied only when displaying.
 
 ### Changed
+- Docs: new guide *Getting your tree out as a GEDCOM file*; the Russian design note moved to
+  `docs/design/russian-interface.md`.
 - A test no longer uses a place string copied from real data (an invented place with the same shape).
 - Branch labels and selection notes are stored as keys plus values (the English text is still kept), so they
   can be re-worded when the language changes.

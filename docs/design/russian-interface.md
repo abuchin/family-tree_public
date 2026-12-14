@@ -1,8 +1,8 @@
-# Plan: Russian version with an EN ⇄ RU toggle button
+# Design note: the EN | RU interface
 
-> **Status: implemented on branch `russian-translation`** (built on the restructured `main`, `family_tree/` package).
-> User documentation is in the README ("Russian and English"). This file is the original plan, kept for the
-> reasoning; where the build differs, this box says how.
+> **Status: implemented.** User documentation is in the README ("Russian and English"). This file is the
+> original plan, kept for the reasoning; where the build differs, this box says how. Useful if you want to add
+> another language.
 >
 > | Plan | As built |
 > |---|---|
@@ -15,8 +15,6 @@
 > | Make the layout a function / cookie first paint | **Not done.** The page paints in `DEFAULT_LANG`, then switches to the saved choice a moment after load. |
 > | Open questions | Defaults used: transliterated draft for unknown names; places not translated; no `?lang=` link. |
 > | Plotly `ru` locale (modebar tooltips) | **Not done**; the chart toolbar tooltips stay English. |
-
-Branch: `russian-translation`.
 
 ## 1. Goal and scope
 
