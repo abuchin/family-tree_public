@@ -7,6 +7,9 @@ All notable changes are listed here. The format follows
 ## [Unreleased]
 
 ### Added
+- `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, issue and pull-request templates, Dependabot.
+- GitHub Actions CI: lint and unit tests on Python 3.11 and 3.13, browser tests, and a package build check.
+- Project links (`[project.urls]`) in `pyproject.toml`.
 - README screenshots of the Tree, Timeline and Map views (`docs/images/`).
 - `examples/`: the sample family as plain files (GEDCOM, places, Russian names), easy to find and try.
 - **EN | RU button.** Switches the whole interface and people's names between English and Russian:
@@ -18,6 +21,9 @@ All notable changes are listed here. The format follows
 - `UNKNOWN` marker in the parser, so the translated "Неизвестно" / "Unknown" is applied only when displaying.
 
 ### Changed
+- Docs: new guide *Getting your tree out as a GEDCOM file*; the Russian design note moved to
+  `docs/design/russian-interface.md`.
+- A test no longer uses a place string copied from real data (an invented place with the same shape).
 - Branch labels and selection notes are stored as keys plus values (the English text is still kept), so they
   can be re-worded when the language changes.
 

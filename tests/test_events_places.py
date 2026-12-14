@@ -124,7 +124,7 @@ def test_free_text_and_ids_are_never_geocoded():
     assert not is_geocodable('to USA (when Joan 6 wks old)?')
     assert not is_geocodable('000-00-0000 Soc Sec #')
     assert not is_geocodable('')
-    assert is_geocodable('Tula, gorod Tula, Oblast Tula, Russian Federation')
+    assert is_geocodable('Anytown, gorod Anytown, Oblast Anytown, Russian Federation')
     assert is_geocodable('Тула')
     assert clean_place('&lt;Anyshire, England&gt;') == 'Anyshire, England'
 

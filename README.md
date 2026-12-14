@@ -71,7 +71,8 @@ family-tree serve examples/sample_family.ged --places examples/sample_places.jso
 
 ## Use your own family
 
-Export a GEDCOM 5.5.1 file from MyHeritage, Ancestry, Gramps or similar, then:
+Export a GEDCOM 5.5.1 file from MyHeritage, Ancestry, Gramps or similar (step by step:
+[Getting your tree out as a GEDCOM file](docs/exporting-gedcom.md)), then:
 
 ```bash
 family-tree serve my_tree.ged
@@ -311,6 +312,9 @@ finished sentences, so a stored selection re-renders in the other language. To a
 `translations.py`, an entry in `i18n.LANGS`, a plural rule, and a button in `layout.language_buttons`.
 
 ## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide (and please never share real family data in
+issues or tests). In short:
 
 1. Fork the repository and create a feature branch.
 2. Add or update tests for your change (`pytest -m "not browser"`, and `pytest tests/browser` for UI changes).

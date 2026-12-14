@@ -33,6 +33,12 @@ dependencies = [
     "python-dotenv>=1.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/abuchin/family-tree_public"
+Documentation = "https://github.com/abuchin/family-tree_public#readme"
+Issues = "https://github.com/abuchin/family-tree_public/issues"
+Changelog = "https://github.com/abuchin/family-tree_public/blob/main/CHANGELOG.md"
+
 [project.optional-dependencies]
 deploy  = ["gunicorn>=22"]                                # serve with: gunicorn family_tree.wsgi:server -w 1
 dev     = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5"]
