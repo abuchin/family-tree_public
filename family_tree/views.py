@@ -263,8 +263,8 @@ def route_endpoints(evs: list[dict], deceased: bool, located,
     dest, kind = None, 'lives'
     if deceased:
         kind = 'died'
-        for t in DEATH_TYPES:
-            hit = [e for e in ok if e['type'] == t]
+        for death_type in DEATH_TYPES:
+            hit = [e for e in ok if e['type'] == death_type]
             if hit:
                 dest = hit[-1]
                 break
